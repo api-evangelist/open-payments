@@ -88,7 +88,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Open Payments Agentic Access](https://apis.io/agentic-access/open-payments/open-payments-agentic-access/)
+- [CMS Open Payments Agentic Access](https://apis.io/agentic-access/open-payments/open-payments-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [Dataset](https://apis.io/schemas/open-payments/open-payments-dataset/)
+- [Query](https://apis.io/schemas/open-payments/open-payments-query/)
+- [QueryResult](https://apis.io/schemas/open-payments/open-payments-query-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Open Payments Context](https://apis.io/jsonld/open-payments/open-payments-context/)
 
 #### Collections (6)
 
@@ -101,30 +115,36 @@ Postman and Open Collection request collections.
 - [CMS Open Payments Datastore Query Metastore API](https://apis.io/collections/open-payments/open-open-payments-metastore-api/)
 - [CMS Open Payments Datastore Query Search API](https://apis.io/collections/open-payments/open-open-payments-search-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CMS Open Payments API Rules](https://apis.io/rules/open-payments/open-payments-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Open Payments Authentication](https://apis.io/security/open-payments/open-payments-authentication/)
-- [Open Payments Domain Security](https://apis.io/security/open-payments/open-payments-domain-security/)
+- [CMS Open Payments Authentication](https://apis.io/security/open-payments/open-payments-authentication/)
+- [CMS Open Payments Domain Security](https://apis.io/security/open-payments/open-payments-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Open Payments Plans Pricing](https://apis.io/plans/open-payments/open-payments-plans-pricing/)
+- [CMS Open Payments Plans Pricing](https://apis.io/plans/open-payments/open-payments-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Open Payments Rate Limits](https://apis.io/rate-limits/open-payments/open-payments-rate-limits/)
+- [CMS Open Payments Rate Limits](https://apis.io/rate-limits/open-payments/open-payments-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Open Payments Finops](https://apis.io/finops/open-payments/open-payments-finops/)
+- [CMS Open Payments Finops](https://apis.io/finops/open-payments/open-payments-finops/)
 
 ## Where to find this API
 
@@ -136,27 +156,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 44.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 48.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 32.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 23.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
@@ -165,13 +185,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Government & Public Sector
+**Regulatory alignment 5.9** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/open-payments/](https://apis.io/providers/open-payments/).
 
